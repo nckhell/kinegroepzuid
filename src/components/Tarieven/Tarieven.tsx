@@ -40,11 +40,17 @@ export const Tarieven = () => {
                 </thead>
                 <tbody>
                   {team
-                    .filter((member) => member.role.includes('kinesitherapie'))
+                    .filter(
+                      (member) =>
+                        member.role.includes('kinesitherapie') &&
+                        member.firstName !== 'Floor'
+                    )
                     .map((member) => (
                       <tr className="bg-white border-b" key={member.firstName}>
                         <td className="px-6 py-4 text-center">
-                          {member.firstName}
+                          {member.firstName === 'Manon'
+                            ? 'Manon/Floor'
+                            : member.firstName}
                         </td>
                         <td className="px-6 py-4 text-center">
                           {member.geconventioneerd

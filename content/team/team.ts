@@ -61,6 +61,24 @@ export const team: TeamType = [
     maxWidth: '150%',
   },
   {
+    firstName: 'Floor',
+    lastName: 'Reynders',
+    geconventioneerd: false,
+    description: `<p>Floor behaalde in 2025 haar masterdiploma Revalidatiewetenschappen en Kinesitherapie aan de KU Leuven, met specialisatie in neurologische aandoeningen waarna ze zich in 2026 nog bijschoolde met een Master-na-Master in de Manuele Therapie. De combinatie van neurologische revalidatie en manuele therapie biedt haar de mogelijkheid om zowel neurologische (CVA, dwarslaesie, parkinson, spieraandoeningen, aandoeningen van het centrale of perifere zenuwstelsel,…) als klassieke musculoskeletale klachten te behandelen.</p><p>Naast haar werk in de praktijk is Floor werkzaam op de ambulante revalidatieafdeling van ZAS Middelheim waar ze voornamelijk orthopedische en neurologische patiënten behandelt.</p><p>In haar vrije tijd houdt Floor zich bezig met lopen, fitness en boksen.</p>`,
+    role: 'Manuele therapie – neurologische kinesitherapie',
+    specialitities: ['Neurologische revalidatie', 'Manuele therapie'],
+    imageFileName: 'floor-reynders.png',
+    imageWidth: '715',
+    imageHeight: '743',
+    phone: '0478 77 86 89',
+    appointmentUrl:
+      'https://www.q-top.be/online-planner-v2/NL/?root=kq559332.67',
+    backgroundPosition: {
+      left: '-20px',
+    },
+    maxWidth: '120%',
+  },
+  {
     firstName: 'Aiko',
     lastName: 'Deckers',
     geconventioneerd: false,

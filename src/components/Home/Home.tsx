@@ -24,7 +24,8 @@ export const Home = () => {
       </h1>
       <p className="mx-auto mt-8 max-w-2xl text-xl tracking-tight text-slate-700">
         Wij zijn een groepspraktijk van paramedici met als hoofdactiviteit
-        kinesitherapie & manuele therapie, aangevuld met diëtiek,
+        kinesitherapie, manuele therapie & neurologische revalidatie,
+        aangevuld met diëtiek,
         tabakologie, podologie en personal training.
       </p>
       <div className="mt-10 flex justify-center gap-x-6">

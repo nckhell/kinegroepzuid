@@ -8,9 +8,11 @@ import { TeamMemberType } from '../../types/team.types'
 import { Button } from '../Button'
 import { Container } from '../Container'
 
+const TARIEF_39 = new Set(['Manon', 'Floor'])
+
 const getTarief = (member: TeamMemberType): string => {
   if (member.geconventioneerd) return '€31,64'
-  if (member.firstName === 'Manon') return '€39,00'
+  if (TARIEF_39.has(member.firstName)) return '€39,00'
   return '€41,00'
 }
 
