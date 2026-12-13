@@ -52,7 +52,7 @@ export const team: TeamType = [
     imageHeight: '428',
     phone: '0492657249',
     appointmentUrl:
-      'https://agenda.crossuite.com/KGZ/l/n5r4v5z5j454u2944444/o/54335474r2',
+      'https://book.crossuite.app/bc6b9d85-06c3-473d-896f-f0393083475b/select-treatment',
     backgroundPosition: {
       left: '-20px',
       top: '-20px',
